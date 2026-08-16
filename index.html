@@ -3,65 +3,155 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Minimercado - Productos y Precios</title>
+  <title>Kwik-E-Mart - ¡Vuelva Prontos!</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Encabezado / Branding -->
+  <!-- Encabezado con paleta oficial Kwik-E-Mart: Verde, Naranja, Rojo, Amarillo -->
   <header class="header">
-    <div class="container">
-      <h1 class="logo">Kwik-e-Mark</h1>
-      <p class="tagline">Calidad y frescura al mejor precio, ¡VUELVA PRONTOS!</p>
+    <div class="header-top-stripe"></div>
+    <div class="container header-container">
+      <div class="brand-badge">¡Gracias por su preferencia!</div>
+      <h1 class="logo">
+        <span class="logo-kwik">KWIK-E-MART</span>
+      </h1>
+      <p class="tagline">¡Calidad, frescura y atención de Apu las 24 horas! <span>¡VUELVA PRONTOS!</span></p>
     </div>
   </header>
 
+  <!-- Banner de Bienvenida -->
+  <section class="hero-banner">
+    <div class="container hero-content">
+      <div class="hero-tag">⚡ Ofertas Imperdibles de la Semana</div>
+      <h2>Productos Frescos y Squishee helado esperándote</h2>
+      <p>Consultá precios actualizados y realizá tu pedido directamente por WhatsApp.</p>
+    </div>
+  </section>
+
   <!-- Contenido Principal -->
-  <main class="container">
+  <main class="container main-content">
     
     <!-- Categoría: Almacén -->
     <section class="category">
-      <h2 class="category-title">Almacén</h2>
+      <div class="category-header">
+        <span class="category-icon">🌾</span>
+        <h2 class="category-title">Almacén y Abarrotes</h2>
+      </div>
+      
       <div class="products-grid">
         <article class="product-card">
-            <img src="https://media.istockphoto.com/id/1425731609/vector/mockup-rice-package-design.jpg?s=2048x2048&w=is&k=20&c=5-pHcKDuz8AAfwSwcTL5WACUyUo5RCscOjlU__5v4KU=" alt="Arroz Largo Fino" class="product-img">
+          <div class="product-badge">Top Ventas</div>
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80" alt="Arroz Largo Fino" class="product-img" loading="lazy">
+          </div>
           <div class="product-info">
             <h3 class="product-name">Arroz Largo Fino 1kg</h3>
-            <p class="product-description">Ideal para tus comidas de todos los días.</p>
-            <span class="product-price">$1.200</span>
+            <p class="product-description">Calidad selección, insustituible para tus comidas de todos los días.</p>
+            <div class="product-footer">
+              <span class="product-price">$1.200</span>
+              <a href="https://wa.me/5412345678?text=Hola!%20Quiero%20pedir%20Arroz%20Largo%20Fino%201kg" class="card-wa-btn" target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
           </div>
         </article>
 
         <article class="product-card">
-          <img src="https://media.istockphoto.com/id/1178733838/vector/sunflower-oil-in-a-glass-bottles-collection.jpg?s=2048x2048&w=is&k=20&c=6Fhva1IeWZysqpyh8VE4bTlJVMUIwifExxRBCIwJzfE=" alt="Aceite de Girasol" class="product-img">
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80" alt="Aceite de Girasol" class="product-img" loading="lazy">
+          </div>
           <div class="product-info">
             <h3 class="product-name">Aceite de Girasol 900ml</h3>
-            <p class="product-description">Puro girasol para tus mejores recetas.</p>
-            <span class="product-price">$2.100</span>
+            <p class="product-description">Puro girasol refinado para dorados y frituras perfectas.</p>
+            <div class="product-footer">
+              <span class="product-price">$2.100</span>
+              <a href="https://wa.me/5412345678?text=Hola!%20Quiero%20pedir%20Aceite%20de%20Girasol%20900ml" class="card-wa-btn" target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-badge">¡Nuevo!</div>
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=600&q=80" alt="Fideos Tallarines" class="product-img" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Fideos Tallarines 500g</h3>
+            <p class="product-description">Pastas de sémola de trigo candeal, ideales para cualquier salsa.</p>
+            <div class="product-footer">
+              <span class="product-price">$950</span>
+              <a href="https://wa.me/5412345678?text=Hola!%20Quiero%20pedir%20Fideos%20Tallarines%20500g" class="card-wa-btn" target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=600&q=80" alt="Café Molido" class="product-img" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Café Molido Intenso 250g</h3>
+            <p class="product-description">Aroma y sabor concentrado para arrancar tus mañanas con energía.</p>
+            <div class="product-footer">
+              <span class="product-price">$3.400</span>
+              <a href="https://wa.me/5412345678?text=Hola!%20Quiero%20pedir%20Café%20Molido%20Intenso%20250g" class="card-wa-btn" target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- Categoría: Bebidas -->
+    <!-- Categoría: Bebidas & Squishees -->
     <section class="category">
-      <h2 class="category-title">Bebidas</h2>
+      <div class="category-header">
+        <span class="category-icon">🥤</span>
+        <h2 class="category-title">Bebidas y Refrigerio</h2>
+      </div>
+
       <div class="products-grid">
         <article class="product-card">
-          <img src="https://media.istockphoto.com/id/2225482973/vector/orange-juice-paper-sticker-icon-in-flat-style-fruit-drink-vector-illustration-on-isolated.jpg?s=2048x2048&w=is&k=20&c=_bMZSQPn5ZuYYNkQ_ObL6wMrQOpz6VlxjnJm8l_EVjI=" alt="Jugo de naranja natural" class="product-img">
+          <div class="product-badge squishee-badge">¡El Clásico!</div>
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=600&q=80" alt="Jugo de Naranja Natural" class="product-img" loading="lazy">
+          </div>
           <div class="product-info">
             <h3 class="product-name">Jugo de Naranja 1L</h3>
-            <p class="product-description">100% natural sin azúcares agregados.</p>
-            <span class="product-price">$1.500</span>
+            <p class="product-description">Exprimido 100% natural, repleto de vitamina C y pura energía.</p>
+            <div class="product-footer">
+              <span class="product-price">$1.500</span>
+              <a href="https://wa.me/5412345678?text=Hola!%20Quiero%20pedir%20Jugo%20de%20Naranja%201L" class="card-wa-btn" target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
           </div>
         </article>
 
         <article class="product-card">
-          <img src="https://media.istockphoto.com/id/2272140880/vector/plastic-water-bottle-icon-in-flat-style-beverage-vector-illustration-on-isolated-background.jpg?s=2048x2048&w=is&k=20&c=8Szmmd7Psr5okA0Vgv1zqHMsVE751omSJucwPL2S7aA=" alt="Agua mineral sin gas" class="product-img">
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1559839914-17aae19cec71?auto=format&fit=crop&w=600&q=80" alt="Agua Mineral Sin Gas" class="product-img" loading="lazy">
+          </div>
           <div class="product-info">
             <h3 class="product-name">Agua Mineral 2L</h3>
-            <p class="product-description">Frescura e hidratación pura.</p>
-            <span class="product-price">$900</span>
+            <p class="product-description">Pura de manantial, ideal para hidratarte en cualquier momento.</p>
+            <div class="product-footer">
+              <span class="product-price">$900</span>
+              <a href="https://wa.me/5412345678?text=Hola!%20Quiero%20pedir%20Agua%20Mineral%202L" class="card-wa-btn" target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-badge squishee-badge">⭐ Squishee Special</div>
+          <div class="img-wrapper">
+            <img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=600&q=80" alt="Gaseosa Cola 2.25L" class="product-img" loading="lazy">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Gaseosa Cola 2.25L</h3>
+            <p class="product-description">Burbujeante y súper helada, la compañía infaltable para tus comidas.</p>
+            <div class="product-footer">
+              <span class="product-price">$2.300</span>
+              <a href="https://wa.me/5412345678?text=Hola!%20Quiero%20pedir%20Gaseosa%20Cola%202.25L" class="card-wa-btn" target="_blank" rel="noopener noreferrer">Pedir</a>
+            </div>
           </div>
         </article>
       </div>
@@ -70,19 +160,31 @@
   </main>
 
   <!-- Botón Flotante de WhatsApp -->
-  <a href="https://wa.me/5412345678?text=Hola,%20quisiera%20consultar%20por%20sus%20productos" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
-    💬 Pedir por WhatsApp
+  <a href="https://wa.me/5412345678?text=Hola%20Apu!%20Quisiera%20consultar%20por%20los%20productos%20del%20Kwik-E-Mart" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <span class="wa-icon">💬</span>
+    <span class="wa-text">¡Hacer Pedido por WhatsApp!</span>
   </a>
 
   <!-- Pie de Página -->
   <footer class="footer">
-    <div class="container">
-      <p class="motivational-quote">"Lo que necesitas hoy, cerca de ti siempre: calidad y confianza en cada compra."</p>
-      <div class="contact-info">
-        <p>Contacto / Consultas vía WhatsApp:</p>
-        <a href="https://wa.me/5412345678" target="_blank" rel="noopener noreferrer" class="footer-whatsapp">+54 12345678</a>
+    <div class="footer-top-stripe"></div>
+    <div class="container footer-content">
+      <div class="apu-quote-box">
+        <p class="motivational-quote">"Un cliente satisfecho es la mayor bendición de nuestro minimercado. ¡Gracias por preferirnos hoy y siempre!"</p>
+        <span class="apu-signature">— Mensaje de Apu Nahasapeemapetilon</span>
       </div>
-      <p class="copyright">&copy; 2026 Kwik-e-Mark. Todos los derechos reservados.</p>
+
+      <div class="contact-info">
+        <p class="contact-label">Atención inmediata vía WhatsApp:</p>
+        <a href="https://wa.me/5412345678" target="_blank" rel="noopener noreferrer" class="footer-whatsapp">
+          📲 +54 12345678
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Kwik-E-Mart. Todos los derechos reservados.</p>
+        <p class="apu-tagline-footer">¡VUELVA PRONTOS!</p>
+      </div>
     </div>
   </footer>
 
